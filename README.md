@@ -168,7 +168,7 @@ https://raw.githubusercontent.com/yuu-git/ateliers-ai-mcp-projectbase/master/llm
 - **ateliers-ai-mcp-core**: MCPプロトコル実装とコア機能
 - **ateliers-ai-mcp-services**: 外部サービス連携（FFmpeg、VOICEVOX等）
 - **ateliers-ai-mcp-tools**: 統合ツール（Docusaurus、AteliersDev等）
-- **ateliers-ai-mcp-processes**: AI統合プロセス（Claude、Copilot等）
+- **ateliers-ai-mcp-stdio**: Claude、Copilot、Cursor向けのstdio MCPサーバー
 - **ateliers-ai-mcpserver**: MCPサーバー実装
 - **ateliers-voice-engines**: 音声エンジン統合
 
