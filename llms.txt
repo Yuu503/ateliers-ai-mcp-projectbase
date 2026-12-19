@@ -25,7 +25,7 @@ AIがプロジェクトの意図を正確に理解し、一貫性のあるコー
 - **ateliers-ai-mcp-core**: MCPプロトコル実装とコア機能
 - **ateliers-ai-mcp-services**: 外部サービス連携（FFmpeg、VOICEVOX等）
 - **ateliers-ai-mcp-tools**: 統合ツール（Docusaurus、AteliersDev等）
-- **ateliers-ai-mcp-processes**: AI統合プロセス（Claude、Copilot等）
+- **ateliers-ai-mcp-stdio**: Claude、Copilot、Cursor向けのstdio MCPサーバー
 - **ateliers-ai-mcpserver**: MCPサーバー実装
 - **ateliers-voice-engines**: 音声エンジン統合
 
@@ -116,7 +116,7 @@ ateliers-ai-mcp-projectbase/
 │  ├─ mcp-core/                         # Core固有ドキュメント
 │  ├─ mcp-services/                     # Services固有ドキュメント
 │  ├─ mcp-tools/                        # Tools固有ドキュメント
-│  └─ mcp-processes/                    # Processes固有ドキュメント
+│  └─ mcp-stdio/                    # stdio固有ドキュメント
 ├─ README.md
 ├─ llms.txt                              # このファイル
 └─ LICENSE
@@ -131,7 +131,7 @@ ateliers-ai-mcp-projectbase/
 - **overview.md**: ateliers-ai-mcp プロジェクト群の全体像と設計思想
 - **project-relationships.md**: 各プロジェクト間の関係性と依存関係
 - **dependency-management.md**: NuGetパッケージ管理戦略
-- **layer-design.md**: Core/Services/Tools/Processes のレイヤー設計
+- **layer-design.md**: Core/Services/Tools/stdio のレイヤー設計
 
 ### 🎯 Design Principles (準備中)
 
@@ -166,7 +166,7 @@ ateliers-ai-mcp-projectbase/
 - **mcp-core/**: MCPプロトコル実装の詳細仕様
 - **mcp-services/**: 外部サービス統合のベストプラクティス
 - **mcp-tools/**: ツール統合のガイドライン
-- **mcp-processes/**: AI統合プロセスの実装パターン
+- **mcp-stdio/**: AI統合プロセスの実装パターン
 - **voice-engines/**: 音声エンジン統合の技術仕様
 
 ## Usage in AI Tools
@@ -205,7 +205,7 @@ https://raw.githubusercontent.com/yuu-git/ateliers-ai-mcp-projectbase/master/llm
 - [ateliers-ai-mcp-core](https://github.com/yuu-git/ateliers-ai-mcp-core): MCPコア実装
 - [ateliers-ai-mcp-services](https://github.com/yuu-git/ateliers-ai-mcp-services): MCPサービス実装
 - [ateliers-ai-mcp-tools](https://github.com/yuu-git/ateliers-ai-mcp-tools): MCPツール実装
-- [ateliers-ai-mcp-processes](https://github.com/yuu-git/ateliers-ai-mcp-processes): MCPプロセス実装
+- [ateliers-ai-mcp-stdio](https://github.com/Ateliers-Dev/ateliers-ai-mcp-stdio): MCPプロセス実装
 - [ateliers-ai-mcpserver](https://github.com/yuu-git/ateliers-ai-mcpserver): MCPサーバー実装
 - [ateliers-voice-engines](https://github.com/yuu-git/ateliers-voice-engines): 音声エンジン実装
 
